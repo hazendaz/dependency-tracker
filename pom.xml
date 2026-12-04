@@ -1279,12 +1279,12 @@
                     </execution>
 
                     <execution>
-                        <id>npm clean cache</id>
+                        <id>npm cache verify</id>
                         <goals>
                             <goal>npm</goal>
                         </goals>
                         <configuration>
-                            <arguments>cache clean --force</arguments>
+                            <arguments>cache verify</arguments>
                         </configuration>
                     </execution>
 
