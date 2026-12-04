@@ -62,7 +62,7 @@
         <asm.version>9.11.1</asm.version>
         <bc.version>2.73.13</bc.version>
         <deltaspike.version>2.0.1</deltaspike.version>
-        <groovy.version>6.0.0</groovy.version>
+        <groovy.version>6.0.1</groovy.version>
         <hk2.version>4.0.3</hk2.version>
         <jackson.version>2.23.0</jackson.version>
         <janino.version>3.1.12</janino.version>
