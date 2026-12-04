@@ -81,7 +81,7 @@
         <weld-impl.version>7.0.0.Final</weld-impl.version>
 
         <!-- Node Version -->
-        <node.version>v24.16.0</node.version>
+        <node.version>v26.14.0</node.version>
 
         <!-- Frontend Configuration -->
         <frontend.path>${main.basedir}</frontend.path>
