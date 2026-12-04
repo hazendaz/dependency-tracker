@@ -3,6 +3,6 @@
     "version": "44.155.7",
     "private": true,
     "devDependencies": {
-        "renovate": "45.6.3"
+        "renovate": "45.9.0"
     }
 }
