@@ -1072,14 +1072,6 @@
     "optional" : false,
     "integrity" : "sha512:ld5LIzEMMOYdo9+5Sn2rmugaUFyRk9ga+veoTKwteFyzAlth7foho0Vt0RvcbB7mJoYr4/SYjowSNvhQsOi4Dw=="
   }, {
-    "groupId" : "org.objenesis",
-    "artifactId" : "objenesis",
-    "version" : "3.6",
-    "scope" : "test",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:eQL6Gz/FIsLdHlVB9nC5at4+TLXJT/CuiUauDDT2MN7rd0HTZLKXGbNA3X05ZZhwJMmWYyQLKCCwJYkjOkQeOw=="
-  }, {
     "groupId" : "org.omnifaces",
     "artifactId" : "omnifaces",
     "version" : "5.5.9",
