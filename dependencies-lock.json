@@ -1088,14 +1088,6 @@
     "optional" : false,
     "integrity" : "sha512:BaiA/Wif1bPzEClI5RtbOtdnhc2O1CYB5hUXVLO9O9iBJljY99mLiDJjrGHGXrPgYSFeQUs+GRw8dWx5COz4Lw=="
   }, {
-    "groupId" : "org.junit.jupiter",
-    "artifactId" : "junit-jupiter-engine",
-    "version" : "6.1.3",
-    "scope" : "test",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:fcs+WsZewAUoV1epV31eTtXm+tYq7YkOXMdygBRg+JdG/lWZAV52MP4bxRMGTTy1A3uUWYQPdWDDpJn5B4KEKg=="
-  }, {
     "groupId" : "org.junit.platform",
     "artifactId" : "junit-platform-commons",
     "version" : "6.1.3",
@@ -1103,14 +1095,6 @@
     "type" : "jar",
     "optional" : false,
     "integrity" : "sha512:8RcCf6f/4s1dJJYtEVulAL7i90jz2vxR4LyYiqE0n7W2L0AxE1BW6ya1+7KpXFRgoS+lQDeu+/zv/0mFkLM+bg=="
-  }, {
-    "groupId" : "org.junit.platform",
-    "artifactId" : "junit-platform-engine",
-    "version" : "6.1.3",
-    "scope" : "test",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:J+fymIMPdlwzACRqepdcqYxRQ+vAQE/HnYxEvpCY4FvRwUrJfcjOQIjAD7EIWQMvXj6ap75Japs0XxHc74QP3g=="
   }, {
     "groupId" : "org.mockito",
     "artifactId" : "mockito-core",
