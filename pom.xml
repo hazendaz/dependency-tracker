@@ -302,7 +302,6 @@
         <dependency>
             <groupId>net.sourceforge.cssparser</groupId>
             <artifactId>cssparser</artifactId>
-            <version>0.9.30</version>
             <scope>compile</scope>
         </dependency>
         <dependency>
@@ -313,7 +312,6 @@
         <dependency>
             <groupId>com.google.guava</groupId>
             <artifactId>guava</artifactId>
-            <version>33.8.0-jre</version>
             <scope>compile</scope>
         </dependency>
         <dependency>
