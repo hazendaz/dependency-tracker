@@ -552,22 +552,6 @@
     "optional" : false,
     "integrity" : "sha512:NYJKA86QsZiq+xjnlDWU7YM7JXvwLl75aQ14IiTmg4IyKYQwYnRVu163qRvNQhRLNCc8+Ec3GdfX9kY4FkyJ+Q=="
   }, {
-    "groupId" : "net.bytebuddy",
-    "artifactId" : "byte-buddy-agent",
-    "version" : "1.10.14",
-    "scope" : "test",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:cP2Y+SOvzcDaZK8S50zw7tCr4/ko/ZthIMPc+HBRt43nRZaXyI6VQzbXYFehHrCvv1OqQfACaZt0WIXVTrq3xQ=="
-  }, {
-    "groupId" : "net.bytebuddy",
-    "artifactId" : "byte-buddy",
-    "version" : "1.10.14",
-    "scope" : "test",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:MK22PquDo2986YjChYv1QYwNPkSMTkzjO4USnCT0eTJi61uCe2k/sntn4YDQp3Zv9qZm1hM6Dnqlr6bZp/lUEw=="
-  }, {
     "groupId" : "net.java.dev.jna",
     "artifactId" : "jna-platform",
     "version" : "5.19.1",
@@ -1162,14 +1146,6 @@
     "type" : "jar",
     "optional" : false,
     "integrity" : "sha512:wxyxY/Sobfn4Xmzuq7D2cggOGu1kxQrv+4TVra3eetGew9PgG4rfwpZ316XyzloYLkxZP7pyYmv5wtbXw2ZArw=="
-  }, {
-    "groupId" : "org.powermock",
-    "artifactId" : "powermock-reflect",
-    "version" : "2.0.9",
-    "scope" : "test",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:FhWhr1vSKVvDMzbnXQ47PYrqSGsE7Vp5Qc5dTiV0zI4bFsYV6/pzFP9DLi99vRHfxSP3z9HtZavf7eKDi+bxxg=="
   }, {
     "groupId" : "org.projectlombok",
     "artifactId" : "lombok",
