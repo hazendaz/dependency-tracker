@@ -720,30 +720,6 @@
     "optional" : false,
     "integrity" : "sha512:8sxryMml29jwCKm0H47jpcJwUtnCNdzP+0VcjlWlm/pFwry/0P9F/I56jvTsOHeRshjr4xhRVOx56R7B02HzNQ=="
   }, {
-    "groupId" : "org.glassfish.hk2.external",
-    "artifactId" : "aopalliance-repackaged",
-    "version" : "4.0.3",
-    "scope" : "compile",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:i8LzineRAE5iXOXMKzyCpIcXxB6YEvvnowb9aPos7oWEWdSmrJfe3DU5REb3OGus0Y7d0miHdeIBtIr/WyIGfA=="
-  }, {
-    "groupId" : "org.glassfish.hk2",
-    "artifactId" : "hk2-api",
-    "version" : "4.0.3",
-    "scope" : "compile",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:o8ZswEEVqsu1TMIR+QIDaIDDxSkPvejeYwFj9qxZ3zkPUUufNx0IdQxMjPcsUNJKTFJ1rzk01utLAyA/Kzg4zw=="
-  }, {
-    "groupId" : "org.glassfish.hk2",
-    "artifactId" : "hk2-locator",
-    "version" : "4.0.3",
-    "scope" : "compile",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:hC0VQqIwA7TX4NtgXIyLl3CjtySWYYe0O/JhORjzyKbXguQbRSbohECxo4McVcVJwV0NjahdHjmWN60RxfF3EA=="
-  }, {
     "groupId" : "org.glassfish.hk2",
     "artifactId" : "hk2-utils",
     "version" : "4.0.3",
