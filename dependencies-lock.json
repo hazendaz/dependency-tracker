@@ -896,30 +896,6 @@
     "optional" : false,
     "integrity" : "sha512:ZMOgAtWsTiozqX0iUb+/dPgyDudAyzXqvlxWBqnD9I98kDW/316bk/ZMBl3OVbDIL+Ad0dej4SOIe7e+13JiaQ=="
   }, {
-    "groupId" : "org.jboss.jdeparser",
-    "artifactId" : "jdeparser",
-    "version" : "2.0.3.Final",
-    "scope" : "compile",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:5I+tyCSKhDaBE5lJkovd0+T1oKKitBBg2yuVS0GRTN4j8W/WlB6zUvevqwTekvwgPG3cxgD2vvO/Pq1KXrieYw=="
-  }, {
-    "groupId" : "org.jboss.logging",
-    "artifactId" : "jboss-logging-annotations",
-    "version" : "3.0.4.Final",
-    "scope" : "compile",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:HGh4V7AZk3ilB0FH4BqaHk62RPirJEFmroxDNvGN8viF8gN2yglBghXiEniSVMffSA/CicFrNGVnCMSjgrkrzw=="
-  }, {
-    "groupId" : "org.jboss.logging",
-    "artifactId" : "jboss-logging-processor",
-    "version" : "3.0.4.Final",
-    "scope" : "compile",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:7M7utXy/ITdYWL7uVUEfFbvjFIZQ4FSOrSQn7JZqqwNWkxvWNuUwIt/zrwuIQn21NU3fTDqnwM3A1rQUFpLUhg=="
-  }, {
     "groupId" : "org.jboss.logging",
     "artifactId" : "jboss-logging",
     "version" : "3.6.3.Final",
@@ -927,46 +903,6 @@
     "type" : "jar",
     "optional" : false,
     "integrity" : "sha512:W04CExhdebQHNSAg5VCrC6uoefpGVnC1kvNnGlOuASjOnS0f1nwiY71iXNVUnsRJUh0gAFTIvtngwNG2AEoChw=="
-  }, {
-    "groupId" : "org.jboss.weld.environment",
-    "artifactId" : "weld-environment-common",
-    "version" : "7.0.1.Final",
-    "scope" : "compile",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:FrYZWLXoGA340wk6MJUqm9TR5hMUrYNFLkx3dbBFE3n29oHRIq2gzyUunGySdKz26maO0R5gAQqgKCad6Bzg6Q=="
-  }, {
-    "groupId" : "org.jboss.weld.module",
-    "artifactId" : "weld-jsf",
-    "version" : "7.0.1.Final",
-    "scope" : "compile",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:/61bgyA56SDlbekEibB103vWPgwRTFwLJjfM6hkvY4VJ2HsmdT0Sl6ru99cNBAAPsYIvqAmsuo0mU2SUYOd5qQ=="
-  }, {
-    "groupId" : "org.jboss.weld.module",
-    "artifactId" : "weld-web",
-    "version" : "7.0.1.Final",
-    "scope" : "compile",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:e0WxuYs9tMuznV0yRYzcfAIoNwtxA2i1eEau32NJL6sV7TbLwzXnF0TiW5iR/O5xFIg+5SWk5RJF42t37ibfOw=="
-  }, {
-    "groupId" : "org.jboss.weld.se",
-    "artifactId" : "weld-se-core",
-    "version" : "7.0.1.Final",
-    "scope" : "compile",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:oioAsWcNNvrNmjFwpa7OPE9eeCLI4pEY9B9v7Ws8YDho97RWZ2mP8KY1VgkKVt/NDVdskBGidRfoRddDmwRkJA=="
-  }, {
-    "groupId" : "org.jboss.weld.servlet",
-    "artifactId" : "weld-servlet-core",
-    "version" : "7.0.1.Final",
-    "scope" : "compile",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:RrDwZxJNKTBjiaIGPJW2GKUOn5I214NLPVVvMdhhyZ74fKP34l9kXkeUKnragaEdbeQmKCNHUtNNYikuSiaLXA=="
   }, {
     "groupId" : "org.jboss.weld",
     "artifactId" : "weld-api",
@@ -983,14 +919,6 @@
     "type" : "jar",
     "optional" : false,
     "integrity" : "sha512:aBclF+ev6EcigVikxlk6iPMlb2PRPrOwMLYDAKzG5yJYBbH5s7bfKqpz3fzksSmBwmQB4n8hGBkOPNWX19M/pA=="
-  }, {
-    "groupId" : "org.jboss.weld",
-    "artifactId" : "weld-lite-extension-translator",
-    "version" : "7.0.1.Final",
-    "scope" : "compile",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:zxBGnXedD+BtheGMsr8K7g8CojoHfzKpeQ1gqRKcwCLgViitR2H8QnBqncim1Qk3pveDa+yEhbZvsGHcZtowvw=="
   }, {
     "groupId" : "org.jboss.weld",
     "artifactId" : "weld-spi",
