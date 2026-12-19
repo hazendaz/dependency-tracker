@@ -512,22 +512,6 @@
     "optional" : false,
     "integrity" : "sha512:Eq6RXhzbidlNsu0v8hao6sHeZtdDic4MgG/1S1eQcVLOTsy/x7UsW00FkercVrZkAqU6NzO0NR+Rl7oEsILUyg=="
   }, {
-    "groupId" : "org.apache.ant",
-    "artifactId" : "ant-launcher",
-    "version" : "1.10.18",
-    "scope" : "compile",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:gqazJ3aBeU4NOz1xYgJBZAckw7Kb1jEHzOZTLO4cskDnZ4oM7JuPEJtPU/DFequNS9t4jRw29CPe/5+8mjlbbQ=="
-  }, {
-    "groupId" : "org.apache.ant",
-    "artifactId" : "ant",
-    "version" : "1.10.18",
-    "scope" : "compile",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:ogfWx5aKIvs1cAB0aNETq2E+tjZyKkkMZniv1nfMtnDcEFCbO23K0mKBcjVrP0ef9xcQcJy17DYZvGY5g2RUtQ=="
-  }, {
     "groupId" : "org.apache.commons",
     "artifactId" : "commons-collections4",
     "version" : "4.5.0",
