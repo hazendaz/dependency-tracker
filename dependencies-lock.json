@@ -24,22 +24,6 @@
     "optional" : false,
     "integrity" : "sha512:fIBON99JxkhehLWIfRoxc6EdtTJnqilmiwdTepAcyGiCBHVSNQ4uNFe68JZ4NQG70V6k/9qxPPVzltb20U0NmA=="
   }, {
-    "groupId" : "com.fasterxml.jackson.core",
-    "artifactId" : "jackson-core",
-    "version" : "2.23.1",
-    "scope" : "compile",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:Ol6NJg5CfNEPN0KnyJWqdZfQ3P++15a4Gh6PBjjlN8/JPPnZBHk77glMhRgLZyS1jwJWavZkcZ6lll9s/5zAsQ=="
-  }, {
-    "groupId" : "com.fasterxml.jackson.core",
-    "artifactId" : "jackson-databind",
-    "version" : "2.23.1",
-    "scope" : "compile",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:R6g9Bxk+y45Li+R2m64emEmDqGc/UYQ/resz2y7dyMOBq7wI3aPtTNDNCzTCX2gJUOCEFcl/npKVCxcjN4z4rg=="
-  }, {
     "groupId" : "com.fasterxml.woodstox",
     "artifactId" : "woodstox-core",
     "version" : "7.3.0",
@@ -1290,5 +1274,21 @@
     "type" : "jar",
     "optional" : false,
     "integrity" : "sha512:p42g6oz2KhUiyWzRvyKoMOlM0gRUbBtD7CMWQFkYHHa3EilDOoDZNUu0q9kyg3N0sjZyKQ/djtQl8DWEyRwhPg=="
+  }, {
+    "groupId" : "tools.jackson.core",
+    "artifactId" : "jackson-core",
+    "version" : "3.3.1",
+    "scope" : "compile",
+    "type" : "jar",
+    "optional" : false,
+    "integrity" : "sha512:NFIJvLbVfQrBySJ441QBPOfJQ7v6CNiYljZkgmVImpbQXUMqVjxw24qtHfg7WB6RJvETSKYnPB9ZJbeJjOMObA=="
+  }, {
+    "groupId" : "tools.jackson.core",
+    "artifactId" : "jackson-databind",
+    "version" : "3.3.1",
+    "scope" : "compile",
+    "type" : "jar",
+    "optional" : false,
+    "integrity" : "sha512:FFueQZxeemYHWAssUHdjxnoQm2W0ZTjM0Q2EYHDY9Ov5vqLvGxgUIR1Om4hmmmX9WCDW9CFnW/83rMctPnlj/g=="
   } ]
 }

@@ -62,7 +62,7 @@
         <bc.version>2.73.14</bc.version>
         <deltaspike.version>2.0.1</deltaspike.version>
         <hk2.version>4.0.3</hk2.version>
-        <jackson.version>2.23.1</jackson.version>
+        <jackson.version>3.3.1</jackson.version>
         <janino.version>3.1.12</janino.version>
         <jersey.version>4.0.3</jersey.version>
         <jna.version>5.19.1</jna.version>
@@ -93,7 +93,7 @@
                 <scope>import</scope>
             </dependency>
             <dependency>
-                <groupId>com.fasterxml.jackson</groupId>
+                <groupId>tools.jackson</groupId>
                 <artifactId>jackson-bom</artifactId>
                 <version>${jackson.version}</version>
                 <type>pom</type>
@@ -755,7 +755,7 @@
             <scope>compile</scope>
         </dependency>
         <dependency>
-            <groupId>com.fasterxml.jackson.core</groupId>
+            <groupId>tools.jackson.core</groupId>
             <artifactId>jackson-databind</artifactId>
             <scope>compile</scope>
         </dependency>
