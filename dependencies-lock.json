@@ -1142,7 +1142,7 @@
     "groupId" : "org.projectlombok",
     "artifactId" : "lombok",
     "version" : "1.18.48",
-    "scope" : "test",
+    "scope" : "provided",
     "type" : "jar",
     "optional" : false,
     "integrity" : "sha512:ZoW3U7mm61eWdqaESlTY9Bk1OS3F/qr+2RV3MXm1D31WSwcoQAROfQkmR0WYwvFXgGNF9CpSmA7DqjbJK3E2GQ=="
