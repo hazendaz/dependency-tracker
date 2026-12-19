@@ -1115,14 +1115,6 @@
     "integrity" : "sha512:1W2juIIJnLOkC2PAKj8VIbtHnEdIKpiGqeK5+PaLYy9OVd2RB2BaqiPif7l4OsdysRwRLxps0Cd8UaEZ6jYFow==",
     "classifier" : "win"
   }, {
-    "groupId" : "org.ow2.asm",
-    "artifactId" : "asm",
-    "version" : "9.11.1",
-    "scope" : "compile",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:wxyxY/Sobfn4Xmzuq7D2cggOGu1kxQrv+4TVra3eetGew9PgG4rfwpZ316XyzloYLkxZP7pyYmv5wtbXw2ZArw=="
-  }, {
     "groupId" : "org.projectlombok",
     "artifactId" : "lombok",
     "version" : "1.18.48",

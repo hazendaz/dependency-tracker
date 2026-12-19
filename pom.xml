@@ -59,7 +59,6 @@
 
         <!-- Dependencies -->
         <ant.version>1.10.18</ant.version>
-        <asm.version>9.11.1</asm.version>
         <bc.version>2.73.14</bc.version>
         <deltaspike.version>2.0.1</deltaspike.version>
         <hk2.version>4.0.3</hk2.version>
@@ -111,13 +110,6 @@
                 <groupId>org.glassfish.jersey</groupId>
                 <artifactId>jersey-bom</artifactId>
                 <version>${jersey.version}</version>
-                <type>pom</type>
-                <scope>import</scope>
-            </dependency>
-            <dependency>
-                <groupId>org.ow2.asm</groupId>
-                <artifactId>asm-bom</artifactId>
-                <version>${asm.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
@@ -921,11 +913,6 @@
             <groupId>org.wildfly.security.jakarta</groupId>
             <artifactId>jakarta-authorization</artifactId>
             <version>4.0.0.Final</version>
-            <scope>compile</scope>
-        </dependency>
-        <dependency>
-            <groupId>org.ow2.asm</groupId>
-            <artifactId>asm</artifactId>
             <scope>compile</scope>
         </dependency>
         <dependency>
