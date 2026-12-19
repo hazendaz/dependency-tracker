@@ -1020,28 +1020,12 @@
     "integrity" : "sha512:LjunbvzWyQDMinRP9lN4T8tdsmX+NM7xuXQNSL5UqfE349q5TmLE23+IxK4TjWqx0SYxduInTiaf9kVImAXBjQ=="
   }, {
     "groupId" : "org.slf4j",
-    "artifactId" : "log4j-over-slf4j",
-    "version" : "2.0.20",
-    "scope" : "compile",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:jGAqKqHZQzRn6vYw7IGgK+2v7zmaMTwXsI+yVx8SqUh22+F835wVlgr9ZE3X3LwCI+yqsPR4AgZfoTZgIJ8QGA=="
-  }, {
-    "groupId" : "org.slf4j",
     "artifactId" : "slf4j-api",
     "version" : "2.0.20",
     "scope" : "compile",
     "type" : "jar",
     "optional" : false,
     "integrity" : "sha512:ar9iGMJVigBZ81zswk2z7xVS28zfuPMtbJ0dixH9VFQF4E55ZzIZ0Z4XuZymoqPafZIAa8rtqhVka/B3NxFdFw=="
-  }, {
-    "groupId" : "org.slf4j",
-    "artifactId" : "slf4j-ext",
-    "version" : "2.0.20",
-    "scope" : "compile",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:URvJ9qlTan0q1rvRddYAP4+AEY3Ai4iUK3ju5SvOm8sYA38l8hx2QDEWmkQ0eL6sZpMOf6S3pBo2BC9Sn/vfMg=="
   }, {
     "groupId" : "org.springframework.boot",
     "artifactId" : "spring-boot-autoconfigure",
