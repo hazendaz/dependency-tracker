@@ -658,12 +658,6 @@
         </dependency>
         <dependency>
             <groupId>org.glassfish.metro</groupId>
-            <artifactId>webservices-api</artifactId>
-            <version>${metro.version}</version>
-            <scope>compile</scope>
-        </dependency>
-        <dependency>
-            <groupId>org.glassfish.metro</groupId>
             <artifactId>webservices-rt</artifactId>
             <version>${metro.version}</version>
             <scope>compile</scope>
