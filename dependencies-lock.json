@@ -176,14 +176,6 @@
     "optional" : false,
     "integrity" : "sha512:EDs22PgW0ofpVaDmAiAcZckX47CTXkVRAte5q70xLhti5HprcJFIiwBovb2Bek6D4dh+479F0GUzYcfFhvVnkg=="
   }, {
-    "groupId" : "com.yahoo.platform.yui",
-    "artifactId" : "yuicompressor",
-    "version" : "2.4.8",
-    "scope" : "compile",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:uiWIvVDqowBbGRnarZ+chqMzUc65t7XwqaSYpUjMUj6Z+TRZF6ZDA/jiOSX+6iJjhtPqwB9kD3iNG+THzwMV4A=="
-  }, {
     "groupId" : "com.zaxxer",
     "artifactId" : "HikariCP",
     "version" : "7.1.0",
@@ -1282,14 +1274,6 @@
     "type" : "jar",
     "optional" : false,
     "integrity" : "sha512:0taP0PS/pJTx9/n9+kCL+7Jg+71gqdETAPnX7mFJoJtG4J476nmpuDZkIcn3AFl2YMANSDrWY+09KwScxZhq1Q=="
-  }, {
-    "groupId" : "rhino",
-    "artifactId" : "js",
-    "version" : "1.7R2",
-    "scope" : "compile",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:6q9Up89IKZuel5/PQUhHos/nCmnRnrrqc6cn+/P+NONxBNrYmF0Y/B+ZnMSvLWhQpx46o0MSIvEpsvQvXwyKGg=="
   }, {
     "groupId" : "se.jiderhamn.classloader-leak-prevention",
     "artifactId" : "classloader-leak-prevention-core",
