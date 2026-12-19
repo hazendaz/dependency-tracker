@@ -625,28 +625,12 @@
     "integrity" : "sha512:R8qeXcORhVUgLXDB1sE1AWOLp2hFa2Ag/tq2b58YfbkDiXgNr8id5LPvpq4IjrdGGBNqoP6WFdzL3nl2EYa4fA=="
   }, {
     "groupId" : "org.bouncycastle",
-    "artifactId" : "bcpg-lts8on",
-    "version" : "2.73.14",
-    "scope" : "compile",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:VyzCx72UXjCI2uc9awClD7cMjaoTAnYqej9KNfDujs149JV/PGw7uifcDepjYK/1RYqC2/ei573a5vaJ3XyUPA=="
-  }, {
-    "groupId" : "org.bouncycastle",
     "artifactId" : "bcprov-lts8on",
     "version" : "2.73.14",
     "scope" : "compile",
     "type" : "jar",
     "optional" : false,
     "integrity" : "sha512:mUBiY8OvqoGsnAy70HVKL/jBXXLnB/CghYpcAgh37UrDSrGICiBojrMzO9j6Q77tw0OwP+BL1XfNffu2Qa7PsA=="
-  }, {
-    "groupId" : "org.bouncycastle",
-    "artifactId" : "bcutil-lts8on",
-    "version" : "2.73.14",
-    "scope" : "compile",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:nS0yGBR6/Jaz/GpSbFQ/Zx4+3nzcHjcnP+YE7bfbzvbln1gb5Z/cnjFnDe5BDq1+ydU4R30nL3xYaAIZCPAaGw=="
   }, {
     "groupId" : "org.checkerframework",
     "artifactId" : "checker-qual",
