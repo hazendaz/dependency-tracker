@@ -563,12 +563,6 @@
             <scope>compile</scope>
         </dependency>
         <dependency>
-            <groupId>com.github.waffle</groupId>
-            <artifactId>waffle-jna-jakarta</artifactId>
-            <version>3.7.0</version>
-            <scope>compile</scope>
-        </dependency>
-        <dependency>
             <groupId>jakarta.ws.rs</groupId>
             <artifactId>jakarta.ws.rs-api</artifactId>
             <version>4.0.0</version>
