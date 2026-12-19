@@ -728,14 +728,6 @@
     "optional" : false,
     "integrity" : "sha512:1C3ZBNADT3FiyQ4OjD9jGX2OiD+UWs1ADZOkMiekkjP+RVIdhtwHD7aujGRw+eeLb6gzDoXddvUep+QjiZiMhA=="
   }, {
-    "groupId" : "org.glassfish.jersey.containers",
-    "artifactId" : "jersey-container-servlet",
-    "version" : "4.0.3",
-    "scope" : "compile",
-    "type" : "jar",
-    "optional" : false,
-    "integrity" : "sha512:2DPNHZUKd5fpF2ktKpeeayf82WKAN14A6+4E6D3fV7xDG33yfiJLBATU054XTihRan44I8MUZXsUqniM+xe57g=="
-  }, {
     "groupId" : "org.glassfish.jersey.core",
     "artifactId" : "jersey-client",
     "version" : "4.0.3",
