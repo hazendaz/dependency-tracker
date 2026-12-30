@@ -290,7 +290,7 @@
         <dependency>
             <groupId>org.omnifaces</groupId>
             <artifactId>omnifaces</artifactId>
-            <version>5.5.9</version>
+            <version>5.6.1</version>
             <scope>compile</scope>
         </dependency>
         <dependency>
